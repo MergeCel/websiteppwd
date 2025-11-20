@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>FMIPA Universitas Tanjungpura</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body { background-color: #f8f9fa; }
+
+        /* Navbar putih */
+        .navbar { background-color: #ffffff !important; }
+
+        /* Hover underline kuning only on hover */
+        .nav-link {
+            position: relative;
+            font-weight: 600;
+            color: #000 !important;
+        }
+        .nav-link::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -6px; /* sedikit turun agar tidak menempel pada teks */
+            width: 0;
+            height: 3px;
+            background-color: #FFC50F;
+            transition: width .25s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        /* offset untuk konten agar tidak tertutup fixed navbar */
+        main { padding-top: 80px; }
+
+        /* optional: card image fit */
+        .card-img-top {
+            object-fit: cover;
+            height: 180px;
+        }
+    </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm fixed-top" aria-label="Main navigation">
+    <div class="container">
+        <a class="navbar-brand" href="#beranda">
+            <img src="https://mipa.untan.ac.id/images/logo-mipa-dark.png" height="32" alt="FMIPA UNTAN logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse" aria-controls="navCollapse" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="navCollapse" class="collapse navbar-collapse">
+            <ul class="navbar-nav ms-auto gap-2">
+                <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                <li class="nav-item"><a class="nav-link" href="#tentang">Tentang</a></li>
+                <li class="nav-item"><a class="nav-link" href="#program">Program Studi</a></li>
+                <li class="nav-item"><a class="nav-link" href="#berita">Berita</a></li>
+                <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<main>
+
+    <!-- HERO -->
+    <section id="beranda" class="d-flex align-items-center justify-content-center" style="
+        height: 400px;
+        background-image: url('https://mipa.untan.ac.id/file/slideshow/02e4cf16378ac1e1214fcef62c2d231e.JPG');
+        background-size: cover;
+        background-position: center;
+        color: #fff;
+        text-shadow: 2px 10px 10px rgba(0,0,0,0.5);
+    ">
+        <div class="text-center">
+            <h1 class="display-5 fw-bold">Selamat Datang di FMIPA UNTAN</h1>
+            <p class="lead">Quality is Our Concern</p>
+        </div>
+    </section>
+
+    <div class="container my-5">
+
+        <!-- TENTANG -->
+        <section id="tentang" class="mb-5">
+            <h2 class="text-center mb-4">Tentang Fakultas</h2>
+            <div class="row">
+                <div class="col-md-8">
+                    <p>
+                    Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Tanjungpura (FMIPA UNTAN) merupakan lembaga pendidikan tinggi yang berkomitmen dalam penyelenggaraan pendidikan, penelitian, dan pengabdian kepada masyarakat di bidang sains dan teknologi. Kami terus mendorong inovasi, integritas akademik, serta pengembangan ilmu pengetahuan yang berkontribusi bagi kemajuan bangsa dan kesejahteraan masyarakat, khususnya di wilayah Kalimantan Barat.
+                    </p>
+                </div>
+                <div class="col-md-4">
+                    <img src="https://mipa.untan.ac.id/file/slideshow/f17be5239a6b046ccd3ffc76da77d054.webp" class="img-fluid rounded" alt="FMIPA image">
+                </div>
+            </div>
+        </section>
+
+        <!-- PROGRAM STUDI -->
+        <section id="program" class="mb-5">
+            <h2 class="text-center mb-4">Program Studi</h2>
+
+            <div id="prodiCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <!-- Slide 1: 3 cards -->
+                    <div class="carousel-item active">
+                        <div class="row gx-3 justify-content-center">
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Matematika</h5>
+                                        <p class="card-text">Kajian teori dan terapan matematika.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Fisika</h5>
+                                        <p class="card-text">Studi fenomena alam dan aplikasinya.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Biologi</h5>
+                                        <p class="card-text">Eksplorasi ilmu kehidupan.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row gx-3 justify-content-center">
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Statistika</h5>
+                                        <p class="card-text">Ilmu pengolahan data dan probabilitas.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Kimia</h5>
+                                        <p class="card-text">Studi transformasi materi dan reaksinya.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-4 d-none d-md-block">
+                                <div class="card h-100">
+                                    <div class="card-body text-center">
+                                        <h5 class="card-title">Sistem Informasi</h5>
+                                        <p class="card-text">Mempelajari pemanfaatan teknologi.</p>
+                                        <a href="#" class="btn btn-primary">Pelajari</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#prodiCarousel" data-bs-slide="prev" aria-label="Sebelumnya">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#prodiCarousel" data-bs-slide="next" aria-label="Berikutnya">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+        <!-- BERITA -->
+        <section id="berita" class="mb-5">
+            <h2 class="text-center mb-4">Berita Terbaru</h2>
+
+            <div id="beritaCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+                    <div class="carousel-item active">
+                        <div class="row gx-3 justify-content-center">
+                            <div class="col-12 col-md-6">
+                                <div class="card h-100">
+                                    <img src="https://uizard.io/static/272a26c60a0de66907af9b31967be824/0cfa7/921bc0724e6d469e5a14e9ab74f7897281153fa5-1440x835.webp" class="card-img-top" alt="Berita 1">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Berita 1</h5>
+                                        <p class="card-text">Ringkasan berita penting...</p>
+                                        <a href="#" class="btn btn-outline-primary">Baca</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://uizard.io/static/272a26c60a0de66907af9b31967be824/0cfa7/921bc0724e6d469e5a14e9ab74f7897281153fa5-1440x835.webp" class="card-img-top" alt="Berita 2">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Berita 2</h5>
+                                        <p class="card-text">Ringkasan kejadian terbaru...</p>
+                                        <a href="#" class="btn btn-outline-primary">Baca</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-item">
+                        <div class="row gx-3 justify-content-center">
+                            <div class="col-12 col-md-6">
+                                <div class="card h-100">
+                                    <img src="https://uizard.io/static/272a26c60a0de66907af9b31967be824/0cfa7/921bc0724e6d469e5a14e9ab74f7897281153fa5-1440x835.webp" class="card-img-top" alt="Berita 3">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Berita 3</h5>
+                                        <p class="card-text">Ringkasan berita tambahan...</p>
+                                        <a href="#" class="btn btn-outline-primary">Baca</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 d-none d-md-block">
+                                <div class="card h-100">
+                                    <img src="https://uizard.io/static/272a26c60a0de66907af9b31967be824/0cfa7/921bc0724e6d469e5a14e9ab74f7897281153fa5-1440x835.webp" class="card-img-top" alt="Berita 4">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Berita 4</h5>
+                                        <p class="card-text">Ringkasan berita tambahan...</p>
+                                        <a href="#" class="btn btn-outline-primary">Baca</a>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#beritaCarousel" data-bs-slide="prev" aria-label="Sebelumnya">
+                    <span class="carousel-control-prev-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#beritaCarousel" data-bs-slide="next" aria-label="Berikutnya">
+                    <span class="carousel-control-next-icon bg-dark rounded-circle" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+
+    </div>
+</div>
+
+</main>
+
+<!-- FOOTER -->
+<footer id="kontak" class="text-center bg-warning text-white py-3">
+    <div class="container">
+        <p class="mb-0">&copy; 2024 FMIPA UNTAN — Kontak: info@fmipa.untan.ac.id | (0561) 577963</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Smooth scroll for nav links -->
+<script>
+    document.querySelectorAll('.nav-link').forEach(link => {
+        link.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (!href || !href.startsWith('#')) return;
+            const target = document.querySelector(href);
+            if (target) {
+                e.preventDefault();
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
